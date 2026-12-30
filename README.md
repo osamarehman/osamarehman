@@ -1,13 +1,26 @@
-Usama Rehman — independent engineer in Hyderabad, Pakistan (UTC+5).
+## Hi, I'm Usama Rehman
 
-I build the CRM, the automations and the AI agents a business runs on, deploy them on a server the client owns, and stay on to run them. One roofing company in Maryland has kept me for three years.
+Systems and AI engineer in Hyderabad, Pakistan (UTC+5).
 
-• Stack: Python · TypeScript · FastAPI · Flask · React · SolidJS · PostgreSQL · Redis · Docker Compose · Claude API / Claude Code · OpenAI · VAPI
-• How I work: ordinary code in a repo the client owns, one server in the client's own cloud account (about $25 a month), encrypted backups and a written runbook. Built with Claude Code; architecture and review by me; test-gated pipeline with automatic rollback.
-• My products: ShipDeck (https://app.shipdeck.dev, public beta), Runova, SureCaller, Hisaab
-• Top Rated Plus on Upwork — 46 completed jobs, 5,000+ hours, 100% Job Success
-• I work US and Australian business hours.
+I build AI-powered systems that keep working when I'm not around. Custom CRMs, AI phone agents and coded automations, plus chat-based agents your team can use to make its own edits.
 
-Upwork · LinkedIn · X
+**[Start a project](https://www.usamarehman.dev/#contact)**
 
-> If a cheap off-the-shelf tool is the better answer, I'll say so.
+**Two plans, both running within 30 days**
+- Managed: I host it, run it and keep the code. $999 setup, then $149 a month.
+- Own server: you own the app, the code and the server, in your own cloud account. $5,999 one-time.
+
+**Track record**
+- Top Rated Plus on Upwork. 100% Job Success across 47 contracts and 4,560 hours since 2022.
+- For Capitol Improvements, a US roofer, the voice agent booked 32 roof inspections in 13 days, for $18.59 in call costs.
+
+**My products**
+- [Runova](https://runova.dev): run coding agents on your own Linux server. Also [Runova CRM](https://crm.runova.dev).
+- [SureCaller](https://play.google.com/store/apps/details?id=com.surecaller.app): Android caller ID, on Google Play in Pakistan.
+- Hisaab and Sabiluna: in closed testing.
+
+**Open source:** [Hisaab](https://github.com/osamarehman/Hisaab) · [surecaller-server](https://github.com/osamarehman/surecaller-server) · [claude-mem](https://github.com/osamarehman/claude-mem), session recall for Claude Code
+
+[usamarehman.dev](https://www.usamarehman.dev) · [LinkedIn](https://www.linkedin.com/in/usamamughal95) · [X](https://x.com/usamarehman_dev)
+
+**[Start a project](https://www.usamarehman.dev/#contact)**
